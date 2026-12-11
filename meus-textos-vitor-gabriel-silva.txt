@@ -1,0 +1,283 @@
+### PERGUNTA
+Se apresente como se fosse para uma turma nova.
+### Meu nome é Vitor Gabriel, tenho 20 anos e atualmente curso Análise e Desenvolvimento de Sistemas no IFSP Campus Capivari. Trabalho como engenheiro de software na Stone e tenho bastante interesse pela área de tecnologia No meu tempo livre, gosto de estudar, desenvolver projetos pessoais, jogar e cozinhar.
+
+### PERGUNTA
+Como é a sua rotina num dia normal de aula?
+### Normalmente acordo por volta das 7h da manhã, tomo café da manhã, faço alguns exercícios físicos e começo a trabalhar em home office às 8h30. Costumo almoçar por volta das 13h e às 14h tenho a daily com a minha equipe. Sigo trabalhando até as 17h30, quando paro para tomar banho e jantar.
+
+Às 18h pego a van para ir ao IFSP e retorno para casa por volta das 23h15. Quando chego, geralmente estudo um pouco, seja algum conteúdo relacionado à faculdade ou algum assunto de meu interesse, e vou dormir entre 0h30 e 1h da manhã.
+
+### PERGUNTA
+Por que você escolheu fazer um curso na área de tecnologia?
+### Sempre tive bastante interesse pela área de tecnologia, principalmente pela curiosidade de entender como as coisas funcionam. Quando comecei a ter contato com programação, percebi que era uma área com a qual me identificava bastante, principalmente pela possibilidade de resolver problemas e desenvolver soluções que podem auxiliar outras pessoas. Além disso, é uma área que está em constante evolução e que permite aprender coisas novas todos os dias, o que sempre me chamou bastante a atenção.
+
+### PERGUNTA
+O que você gosta de fazer quando não está estudando?
+### Depende muito do dia, alguns dias prefiro jogar CS2, enquanto em outros dias prefiro de fazer algo que não envolva tecnologia, como tocar violão, desenhar, cozinhar ou cuidar de plantas.
+
+### PERGUNTA
+Qual foi a matéria mais difícil que você já fez no IFSP e por quê?
+### Acredito que foi a matéria de Redes de Computadores, principalmente pela quantidade de conceitos teóricos, protocolos e cálculos envolvidos. Por ter tido um contato muito maior com desenvolvimento de software ao longo da minha trajetória na área de tecnologia, alguns dos conteúdos apresentados na matéria eram relativamente novos para mim, o que exigiu um tempo maior de estudo para compreendê-los.
+
+### PERGUNTA
+Conte uma situação em que você travou num código e como resolveu.
+### Em 2022, fiquei cerca de três dias travado em um projeto desenvolvido com Node.js, Handlebars e MongoDB. Na época, estava nos primeiros meses de contato com programação e não contava com ferramentas de IA para auxiliar na resolução de problemas. O erro estava relacionado ao método populate() do Mongoose, que havia sofrido alterações entre as versões mais novas da biblioteca. Após diversas tentativas de depuração e pesquisas no Stack Overflow, consegui identificar o problema consultando a documentação oficial e adaptar o código à versão utilizada. Essa experiência me ensinou a importância de consultar documentações, verificar versões de dependências e investigar a causa raiz dos problemas.
+
+### PERGUNTA
+O que você espera fazer depois de se formar?
+### Pretendo fazer uma pós graduação na área e a longo prazo empreender em algum nicho com ajuda dos meus conhecimentos em tecnologia.
+
+### PERGUNTA
+Qual linguagem de programação você mais gosta e por quê?
+### Javascript, pois foi a linguagem de programação que me garantiu meu primeiro emprego na área e que trabalho atualmente. Tenho bastante projetos desenvolvidos nela e gosto muito da sua versatilidade, podendo ser utilizada para o frontend quanto para o backend atualmente com o NodeJS, Fastify, NestJS, Express, etc.
+
+### PERGUNTA
+Dê uma dica para um calouro que está começando agora no curso.
+### Focar bastante nas matérias de Estrutura de Dados principalmente e o restante das matérias mais fundamentais (Arquitetura de Computadores, Redes, etc.), pois atualmente com a chegada das IAs se torna cada vez mais fundamental ter uma base bem sólida e ter conhecimento de conceitos atemporais e que independente do momento da área, podem vir a ser úteis.
+
+### PERGUNTA
+Como você costuma estudar para uma prova?
+### No caso das matérias teóricas costumo baixar todos os materiais de aula do professor caso existam e anexar eles para uma IA gerar um quiz deles para mim, no caso das matérias práticas costumo colocar bastante a mão na massa e codar bastante para fixar os conteúdos passado em aula e exercitar minha capacidade lógica.
+
+### PERGUNTA
+Explique o que é uma variável para alguém que nunca programou.
+### A variável seria como fosse uma caixa com uma etiqueta adesiva simbolizando o conteúdo que vai estar presente dentro dessa caixa, exemplo: uma caixa com uma etiqueta adesiva escrito 'Caneta Vermelha', e quando você precisar de uma caneta vermelha, basta olhar para qual caixa tem uma etiqueta adesiva com o item que você deseja.
+
+### PERGUNTA
+Explique a diferença entre um laço for e um laço while.
+### O for é geralmente utilizado quando sabemos quantas vezes queremos repetir uma determinada instrução. Já o while é utilizado quando queremos repetir uma instrução enquanto determinada condição for verdadeira, sem necessariamente saber quantas repetições serão realizadas.
+
+### PERGUNTA
+O que é uma função e por que ela ajuda a organizar o código?
+### Uma função é um bloco de código responsável por realizar uma determinada tarefa. Ela ajuda a organizar o código, evita repetições, facilita a manutenção e permite reutilizar uma mesma lógica em diferentes partes do sistema.
+
+### PERGUNTA
+Explique o que é um banco de dados relacional.
+### É um banco de dados que organiza as informações em tabelas compostas por linhas e colunas. Essas tabelas podem possuir relacionamentos entre si por meio de chaves, permitindo consultar e organizar informações de maneira estruturada. Alguns exemplos são PostgreSQL e MySQL.
+
+### PERGUNTA
+O que é uma API? Explique com um exemplo do dia a dia.
+### Uma API é uma interface que permite a comunicação entre diferentes sistemas. Podemos compará-la com um garçom de restaurante, que recebe o pedido do cliente, leva até a cozinha e retorna com o que foi solicitado, sem que o cliente precise conhecer o funcionamento interno da cozinha.
+
+### PERGUNTA
+Qual a diferença entre frontend e backend?
+### O frontend é a parte da aplicação com a qual o usuário interage, como telas, botões e formulários. Já o backend é responsável pelo processamento das informações, regras de negócio, autenticação e comunicação com o banco de dados.
+
+### PERGUNTA
+O que é o Git e por que ele é tão usado?
+### O Git é uma ferramenta de controle de versão que permite acompanhar as alterações realizadas em um código ao longo do tempo. É muito utilizado porque facilita o trabalho em equipe, permite recuperar versões anteriores e possibilita que diferentes funcionalidades sejam desenvolvidas simultaneamente.
+
+### PERGUNTA
+Explique o que é recursão.
+### Recursão é quando uma função chama ela mesma para resolver um problema, normalmente dividindo esse problema em partes menores. É necessário definir uma condição de parada para evitar que a função continue sendo executada indefinidamente.
+
+### PERGUNTA
+O que é complexidade de algoritmo? Por que ela importa?
+### A complexidade de um algoritmo representa como o consumo de tempo ou memória cresce conforme aumenta a quantidade de dados processados. Ela é importante para desenvolver soluções mais eficientes e que consigam trabalhar com grandes volumes de informações.
+
+### PERGUNTA
+Explique o que é programação orientada a objetos.
+### É um paradigma de programação que organiza o código por meio de objetos, que possuem características e comportamentos. Possui conceitos como encapsulamento, herança, abstração e polimorfismo, que ajudam na organização e reutilização do código.
+
+### PERGUNTA
+O que é inteligência artificial, explicando de um jeito simples?
+### Inteligência artificial é uma área da computação que busca desenvolver sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana, como reconhecer imagens, interpretar textos, identificar padrões e tomar decisões.
+
+### PERGUNTA
+Qual a diferença entre inteligência artificial, aprendizado de máquina e aprendizado profundo?
+### Inteligência artificial é a área mais abrangente. O aprendizado de máquina é uma parte da IA que permite que sistemas aprendam padrões a partir de dados. Já o aprendizado profundo é uma parte do aprendizado de máquina que utiliza redes neurais com múltiplas camadas para resolver problemas mais complexos.
+
+### PERGUNTA
+O que é uma rede neural?
+### Uma rede neural é um modelo computacional inspirado no funcionamento dos neurônios do cérebro humano. Ela é composta por neurônios artificiais organizados em camadas, que processam informações e aprendem padrões durante o treinamento.
+
+### PERGUNTA
+Explique o que é um neurônio artificial e o que a função de ativação faz.
+### Um neurônio artificial recebe valores de entrada, aplica pesos a esses valores e realiza um cálculo para produzir uma saída. A função de ativação transforma o resultado desse cálculo e permite que a rede aprenda relações mais complexas entre os dados.
+
+### PERGUNTA
+O que é o treinamento de uma rede neural?
+### É o processo em que a rede neural recebe dados, realiza previsões, calcula seus erros e ajusta seus pesos para melhorar os resultados. Esse processo é repetido diversas vezes até que o modelo consiga identificar os padrões desejados.
+
+### PERGUNTA
+O que é overfitting e como dá para perceber que ele está acontecendo?
+### Overfitting acontece quando um modelo aprende excessivamente as características dos dados utilizados no treinamento, perdendo a capacidade de generalizar para novos dados. Podemos perceber isso quando o modelo apresenta resultados muito bons no treinamento, mas resultados consideravelmente inferiores na validação.
+
+### PERGUNTA
+Por que separamos os dados em treino e validação?
+### Os dados de treinamento são utilizados para ensinar o modelo, enquanto os dados de validação são utilizados para avaliar seu desempenho com informações que não foram utilizadas diretamente no aprendizado. Isso ajuda a identificar problemas como o overfitting.
+
+### PERGUNTA
+O que é a acurácia de um modelo? Ela sempre basta para avaliar?
+### A acurácia representa a proporção de previsões corretas realizadas pelo modelo. Entretanto, ela nem sempre é suficiente, principalmente quando existe um desequilíbrio entre as classes. Nesses casos, métricas como precisão, recall e F1-score também são importantes.
+
+### PERGUNTA
+Explique o que é uma rede convolucional e para que ela serve.
+### Uma rede neural convolucional, também conhecida como CNN, utiliza filtros para identificar características presentes nos dados, como bordas, formas e texturas. É muito utilizada em tarefas relacionadas à classificação de imagens e detecção de objetos.
+
+### PERGUNTA
+O que é transfer learning? Conte como você usou na atividade das flores.
+### Transfer learning consiste em reutilizar um modelo previamente treinado e adaptá-lo para resolver um novo problema. Na atividade das flores, utilizei a MobileNetV2, mantendo sua estrutura principal congelada e adaptando a camada de saída para classificar cinco tipos diferentes de flores. Dessa forma, foi possível aproveitar o conhecimento de um modelo existente sem precisar treiná-lo completamente do zero.
+
+### PERGUNTA
+Qual a diferença entre a função sigmoid e a softmax?
+### A sigmoid transforma um valor em um número entre 0 e 1, sendo bastante utilizada em problemas de classificação binária ou com múltiplos rótulos independentes. Já a softmax transforma um conjunto de valores em probabilidades cuja soma é igual a 1, sendo utilizada principalmente em problemas de classificação com múltiplas classes mutuamente exclusivas.
+
+### PERGUNTA
+O que é o YOLO e como foi treinar o seu detector de frutas?
+### O YOLO é um modelo utilizado para detectar e localizar objetos em imagens e vídeos. Na atividade de detecção de frutas, o objetivo foi utilizar imagens identificadas com suas respectivas classes e posições para treinar o modelo, permitindo que ele reconhecesse e localizasse diferentes frutas em novas imagens.
+
+### PERGUNTA
+O que é o gradiente e o que significa descer o gradiente?
+### O gradiente indica a direção e a intensidade de crescimento de uma função. Descer o gradiente significa ajustar os parâmetros do modelo na direção contrária ao gradiente, buscando reduzir o erro e melhorar seu desempenho durante o treinamento.
+
+### PERGUNTA
+Para que serve a taxa de aprendizado?
+### A taxa de aprendizado define a intensidade com que os pesos do modelo são ajustados durante o treinamento. Uma taxa muito alta pode dificultar a convergência do modelo, enquanto uma taxa muito baixa pode tornar o aprendizado excessivamente demorado.
+
+### PERGUNTA
+O que é uma época de treinamento?
+### Uma época representa uma passagem completa do modelo por todos os dados de treinamento. Durante o treinamento, normalmente são realizadas várias épocas para que o modelo consiga ajustar seus pesos e melhorar gradualmente suas previsões.
+
+### PERGUNTA
+O que é processamento de linguagem natural?
+### Processamento de linguagem natural, também conhecido como PLN, é uma área da inteligência artificial que permite aos computadores processar, interpretar e gerar linguagem humana. Alguns exemplos de aplicações são tradutores, assistentes virtuais e ferramentas de análise de textos.
+
+### PERGUNTA
+O que é um modelo de linguagem como o ChatGPT, explicado para a sua família?
+### É um sistema que foi treinado utilizando uma grande quantidade de textos e aprendeu padrões sobre como as pessoas escrevem e se comunicam. A partir desse conhecimento, ele consegue responder perguntas, gerar textos e auxiliar em diversas tarefas, embora nem sempre suas respostas estejam corretas.
+
+### PERGUNTA
+Você acha que a IA vai acabar com empregos na área de tecnologia?
+### Acredito que a inteligência artificial irá transformar a maneira como trabalhamos na área de tecnologia, automatizando diversas atividades e modificando algumas funções. Entretanto, acredito que profissionais com conhecimentos sólidos, capacidade de resolver problemas e pensamento crítico continuarão sendo importantes, principalmente na tomada de decisões.
+
+### PERGUNTA
+O que é um token em um modelo de linguagem?
+### Um token é uma unidade de informação utilizada por um modelo de linguagem para processar textos. Ele pode representar uma palavra inteira, parte de uma palavra, um número ou até mesmo um símbolo. Os modelos recebem e geram informações por meio desses tokens.
+
+### PERGUNTA
+Por que os modelos de linguagem às vezes inventam coisas?
+### Porque esses modelos são treinados para gerar respostas com base em padrões e probabilidades, e não necessariamente para verificar se todas as informações são verdadeiras. Quando produzem informações incorretas, mas aparentemente convincentes, chamamos esse comportamento de alucinação.
+
+### PERGUNTA
+Explique o que são embeddings com as suas palavras.
+### Embeddings são representações numéricas de informações, como palavras, textos e imagens. Essas representações permitem que computadores comparem informações pelo seu significado, identificando conteúdos semelhantes mesmo quando não utilizam exatamente as mesmas palavras.
+
+### PERGUNTA
+O que você entendeu sobre o mecanismo de atenção dos Transformers?
+### Entendi que o mecanismo de atenção permite que o modelo identifique quais partes de um texto são mais relevantes para interpretar determinada informação. Dessa forma, ele consegue relacionar palavras e compreender melhor o contexto, mesmo quando elas estão distantes umas das outras.
+
+### PERGUNTA
+O que você entendeu sobre LoRA?
+### LoRA é uma técnica utilizada para adaptar modelos de inteligência artificial sem precisar modificar todos os seus parâmetros originais. Ela permite treinar uma quantidade menor de parâmetros adicionais, reduzindo o consumo de memória, o tempo e o custo necessário para realizar o treinamento.
+
+### PERGUNTA
+O que você entendeu sobre RAG?
+### RAG é uma técnica que combina modelos de linguagem com fontes externas de informação. Antes de gerar uma resposta, o sistema busca informações relevantes em uma base de conhecimento e fornece esses dados como contexto para o modelo. Isso permite trabalhar com informações específicas e atualizadas sem precisar realizar um novo treinamento.
+
+### PERGUNTA
+Qual parte da disciplina de Inteligência Artificial você mais gostou?
+### A parte que mais gostei foi a relacionada aos modelos de linguagem, embeddings e RAG, principalmente pela possibilidade de aplicar esses conhecimentos no desenvolvimento de soluções reais. Achei interessante entender como podemos integrar modelos de inteligência artificial com sistemas e bases de conhecimento próprias.
+
+### PERGUNTA
+Qual parte da disciplina de Inteligência Artificial você achou mais difícil?
+### A parte que achei mais difícil foi compreender inicialmente os conceitos matemáticos envolvidos no treinamento das redes neurais.
+
+### PERGUNTA
+Resuma em poucas linhas o que você aprendeu nesse semestre.
+### Aprendi assuntos diversos, entre eles, a matéria de Inteligência Artificial me permitiu ter um conhecimento mais voltado para o macro, como os modelos funcionam por baixo dos panos, como são treinadas e conceitos importantes, também aprendi conceitos de segurança de software e como prevenir ataques, conceitos importantes e como tornar aplicações mais seguras. Também aprendi conceitos e diagramas de sistemas de informação, matrizes BPMN, BSP e etc. Além da matéria de tópicos especiais que ensinou conceitos de AWS e explicou os serviços como EC2, S3, RDS, Aurora, Cloufront, IAM, etc.
+
+### PERGUNTA
+Escreva a introdução de um relatório sobre um projeto de software que você fez.
+### O Capivara Solidária é um projeto de extensão desenvolvido por alunos do IFSP Campus Capivari, que tem como principal objetivo auxiliar organizações e projetos sociais a terem uma maior presença digital. A ideia surgiu a partir da percepção de que muitas dessas organizações possuem dificuldades em divulgar suas iniciativas, seja pela falta de recursos financeiros ou de conhecimento técnico.
+
+Para isso, desenvolvemos uma plataforma que permite que essas organizações tenham suas próprias páginas na internet de forma gratuita, podendo personalizar seus conteúdos e divulgar suas iniciativas. Neste relatório, serão apresentados o processo de desenvolvimento da plataforma, as tecnologias utilizadas, os principais desafios encontrados e os resultados obtidos ao longo do projeto.
+
+### PERGUNTA
+Escreva um email para o professor pedindo mais prazo para entregar um trabalho.
+### Boa noite, professor! Tudo bem?
+
+Gostaria de saber se seria possível estender o prazo de entrega do trabalho em alguns dias. Acabei tendo algumas demandas do serviço e de outras matérias nessa semana e não consegui finalizar o trabalho.
+
+Desde já, agradeço pela compreensão.
+
+Atenciosamente,
+Vitor Gabriel.
+
+### PERGUNTA
+Escreva um email para o professor tirando uma dúvida sobre a atividade.
+### Boa noite, professor! Tudo bem?
+
+Estou desenvolvendo a atividade e fiquei com uma dúvida em relação à entrega. Precisamos documentar todo o processo de desenvolvimento ou somente apresentar o resultado final e justificar as decisões que tomamos?
+
+Desde já, agradeço!
+
+Atenciosamente,
+Vitor Gabriel.
+
+### PERGUNTA
+Escreva uma mensagem para o grupo do trabalho combinando a divisão das tarefas.
+### Fala pessoal! Boa noite. Pensei em dividir o trabalho em algumas partes para cada um ir fazendo um pedaço e agilizar o projeto. Posso ficar responsável pela parte de desenvolvimento e auxiliar na documentação tb, ai vcs veem quais outras partes cada um prefere fazer.
+
+Acho bacana tentarmos fechar tudo uns 2 dias antes da entrega para termos tempo de revisar e corrigir alguma coisa caso seja necessário. Oq acham?
+
+### PERGUNTA
+Escreva um post contando que você terminou um projeto.
+### Após alguns meses de desenvolvimento, finalizamos mais um projeto! Durante esse período, tivemos a oportunidade de trabalhar com diferentes tecnologias, enfrentar desafios técnicos e adquirir novos conhecimentos. Fico muito feliz com o resultado alcançado e com todo o aprendizado obtido ao longo desse processo.
+
+### PERGUNTA
+Escreva uma mensagem explicando para um colega por que o código dele deu erro.
+### Dei uma olhada no seu código e percebi que você está tentando acessar uma propriedade de uma variável que ainda não possui um valor definido. Acredito que seja possível resolver isso adicionando uma validação antes de acessar essa propriedade ou verificando onde a variável está sendo inicializada.
+
+### PERGUNTA
+Escreva um post dando uma opinião sobre alguma tecnologia nova.
+### Acredito que os agentes de inteligência artificial representam uma evolução bastante interessante na maneira como desenvolvemos sistemas. A possibilidade de integrar modelos de linguagem com ferramentas, APIs e bases de conhecimento abre espaço para automatizar processos mais complexos. Entretanto, ainda existem desafios importantes relacionados à segurança, confiabilidade e avaliação dos resultados dessas aplicações.
+
+### PERGUNTA
+Escreva uma mensagem pedindo ajuda num fórum porque um código não funciona.
+### Olá, pessoal! Estou desenvolvendo uma aplicação utilizando Node.js e MongoDB, mas estou enfrentando um problema ao tentar consultar algumas informações no banco de dados. Já revisei a configuração da conexão e consultei a documentação da biblioteca, mas ainda não consegui identificar a causa do erro. Alguém já passou por algo semelhante ou poderia me ajudar a identificar o problema?
+
+### PERGUNTA
+Explique como você faria para aprender uma tecnologia nova do zero.
+### Inicialmente, buscaria entender o propósito da tecnologia, seus principais conceitos e problemas que ela resolve. Depois, estudaria sua documentação oficial e desenvolveria pequenos projetos para colocar os conhecimentos em prática. Acredito que a melhor maneira de aprender uma tecnologia é utilizá-la para resolver problemas reais.
+
+### PERGUNTA
+O que torna um código fácil de entender?
+### Um código fácil de entender possui nomes claros para variáveis e funções, responsabilidades bem definidas e uma estrutura organizada. Também é importante evitar complexidades desnecessárias, seguir padrões de desenvolvimento e adicionar comentários quando realmente forem necessários.
+
+### PERGUNTA
+Explique por que testar o código é importante.
+### Testar o código é importante para garantir que as funcionalidades se comportem conforme o esperado e identificar possíveis problemas antes que cheguem ao usuário final. Além disso, os testes aumentam a segurança durante a manutenção do sistema, reduzindo as chances de que novas alterações prejudiquem funcionalidades existentes.
+
+### PERGUNTA
+Qual a diferença entre memória RAM e armazenamento?
+### A memória RAM é utilizada para armazenar temporariamente as informações necessárias durante a execução dos programas. Já o armazenamento, como um SSD ou HD, mantém os arquivos e informações de maneira persistente, mesmo quando o computador é desligado.
+
+### PERGUNTA
+Explique o que acontece quando você digita um site no navegador.
+### nicialmente, o navegador utiliza o DNS para identificar o endereço IP associado ao domínio informado. Depois, estabelece uma conexão com o servidor e realiza uma requisição HTTP ou HTTPS. O servidor retorna os recursos solicitados, como HTML, CSS e JavaScript, que são interpretados pelo navegador para apresentar a página ao usuário.
+
+### PERGUNTA
+O que é computação em nuvem?
+### Computação em nuvem consiste na disponibilização de recursos computacionais por meio da internet, como servidores, bancos de dados, armazenamento e processamento. Ela permite utilizar esses recursos sob demanda, sem a necessidade de adquirir e manter toda uma infraestrutura física própria.
+
+### PERGUNTA
+O que é uma GPU e por que ela é usada para treinar redes neurais?
+### Uma GPU é uma unidade de processamento originalmente desenvolvida para realizar operações gráficas. Por possuir grande capacidade de processamento paralelo, ela também consegue realizar diversas operações matemáticas simultaneamente, acelerando significativamente o treinamento de redes neurais.
+
+### PERGUNTA
+Explique a diferença entre um problema de classificação e um de regressão.
+### Um problema de classificação busca identificar a qual categoria determinada informação pertence, como identificar o tipo de uma fruta em uma imagem. Já um problema de regressão busca prever um valor numérico contínuo, como o preço de um imóvel ou a temperatura de determinado dia.
+
+### PERGUNTA
+O que você faria se o seu modelo tivesse uma acurácia muito alta no treino e baixa na validação?
+### Inicialmente, verificaria se o modelo está sofrendo de overfitting. Para tentar resolver esse problema, poderia aumentar a quantidade e diversidade dos dados de treinamento, utilizar técnicas de regularização, reduzir a complexidade do modelo ou interromper o treinamento quando o desempenho na validação deixasse de melhorar.
+
+### PERGUNTA
+Explique o que é um dataset e por que a qualidade dos dados importa.
+### Um dataset é um conjunto de dados utilizado para treinar, validar ou testar modelos de inteligência artificial. A qualidade desses dados é fundamental, pois informações incorretas, incompletas ou pouco representativas podem prejudicar diretamente o aprendizado e os resultados apresentados pelo modelo.
+
+### PERGUNTA
+Qual conselho você daria para alguém que quer entrar na área de TI?
+### Estudar bastante os fundamentos e ter uma base bem forte em lógica e algoritmos, pois com a chegada das IAs isso vai se tornar cada vez mais fundamental
